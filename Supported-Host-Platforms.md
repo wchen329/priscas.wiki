@@ -6,7 +6,7 @@
    * MSVC 2010 (or possibly another compiler)
 ## Additional requirements for MIPS Tools SIMui
 * Microsoft Windows XP or newer
-* Microsoft .NET Framework 3.5 or newer (tentative)
+* Microsoft .NET Framework 4.5 or newer (tentative)
 
 # Operating Systems
 The following table shows a list of **official** host operating system platforms being targeted.

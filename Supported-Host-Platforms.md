@@ -18,4 +18,4 @@ The following table shows a list of **official** host operating system platforms
 | Debian | 9.x | Jessie |
 | openSUSE | Leap 15.x | - |
 | FreeBSD | 11.x, 12.x | - |
-| Microsoft Windows | NT 5.1, 5.2, 6.x, 10.x | XP, XP x64, 2003 Vista, 7, 8, 8.1, 10 |
+| Microsoft Windows | NT 5.1, 5.2, 6.x, 10.x | XP, XP x64 and 2003, Vista, 7, 8, 8.1, 10 |

@@ -1,8 +1,11 @@
 # Base System Requirements
+## MIPS Tools Core and Shell
 * x86 Personal Computer
 * If Compiling from Source:
    * GCC 6.x
    * MSVC 2010 (or possibly another compiler)
+## MIPS Tools SIMui
+* TBD
 
 # Operating Systems
 The following table shows a list of **official** host operating system platforms being targeted.

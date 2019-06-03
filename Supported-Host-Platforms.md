@@ -1,5 +1,5 @@
 # Base System Requirements
-The base MIPS Tools should be able to be ran easily through the MIPS Tools shell on modern Microsoft Windows systems most UNIX-like systems. MIPS Tools will also have a GUI called MIPS Tools SIMui and this would run officially only on Microsoft Windows systems. However, it may be possible to run on UNIX systems through WINE or perhaps compilation through Mono.
+The base MIPS Tools should be able to be ran easily through the MIPS Tools shell on modern Microsoft Windows systems and most UNIX-like systems. MIPS Tools will also have a GUI called MIPS Tools SIMui and this would run officially only on Microsoft Windows systems. However, it may be possible to run on UNIX systems through WINE or perhaps compilation through Mono.
 ## MIPS Tools Core and Shell
 * x86 Personal Computer
 * If Compiling from Source:

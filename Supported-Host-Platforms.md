@@ -1,4 +1,5 @@
 # Base System Requirements
+The base MIPS Tools should be able to be ran easily through the MIPS Tools shell on modern Microsoft Windows systems most UNIX-like systems. MIPS Tools will also have a GUI called MIPS Tools SIMui and this would run officially only on Microsoft Windows systems. However, it may be possible to run on UNIX systems through WINE or perhaps compilation through Mono.
 ## MIPS Tools Core and Shell
 * x86 Personal Computer
 * If Compiling from Source:
@@ -6,7 +7,7 @@
    * MSVC 2010 (or possibly another compiler)
 ## Additional requirements for MIPS Tools SIMui
 * Microsoft Windows XP or newer
-* Microsoft .NET Framework 4.5 or newer (tentative)
+* Microsoft .NET Framework 4.5 (tentative)
 
 # Operating Systems
 The following table shows a list of **official** host operating system platforms being targeted.

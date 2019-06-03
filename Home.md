@@ -26,7 +26,7 @@ Development will be divided into several milestone with a set of targeted featur
 
 ## Milestone 2 (0.2) [mid July 2019]
 * R10k support
-* x86 Architecture recognition
+* x86 Architecture recognition, and 8086 support
 * Pipelining diagrams
 
 ## Further Development

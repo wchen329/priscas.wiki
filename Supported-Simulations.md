@@ -8,7 +8,7 @@ The following table attempts to summarize a list of architectures eventually to 
 | --- | --- |
 | MIPS-32 | Yes, mostly finished |
 | MIPS-64 | No |
-| x86 (8087 and 286) | No |
+| x86 (8086 and 8087) | No |
 | x86 (386) | No |
 | x86 (586 / 686) | No |
 | x86 (AMD64) | No |

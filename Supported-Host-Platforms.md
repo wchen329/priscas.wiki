@@ -4,7 +4,7 @@ The base MIPS Tools should be able to be ran easily through the MIPS Tools shell
 * x86 Personal Computer
 * If Compiling from Source:
    * GCC 6.x
-   * MSVC 2010 (or possibly another compiler)
+   * MSVC 2010 (or possibly another C++98-compliant compiler)
 ## Additional requirements for MIPS Tools SIMui
 * Microsoft Windows XP or newer
 * Microsoft .NET Framework 4.5 (tentative)

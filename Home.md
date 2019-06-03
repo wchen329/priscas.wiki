@@ -9,7 +9,7 @@ The following is a list of planned features for the simulator:
 * Basic architecture support for simulating a CPU and a single memory system
 * MIPS raw assembler (with no executable formatting)
 * Latency and cycle verbosity support
-* Default single cycle CPU and five stage pipeline support (and pipeline diagrams in ASCII!)
+* Default single cycle CPU and five stage pipeline support and pipeline diagrams in ASCII
 * SMT emulation support
 * R10k processor simulation support
 * Custom processor and ISA (x86?) support through dynamic linking
@@ -27,6 +27,7 @@ Development will be divided into several milestone with a set of targeted featur
 ## Milestone 2 (0.2) [mid July 2019]
 * R10k support
 * x86 Architecture recognition, and 8086 support
+* SMT emulation
 * Pipelining diagrams
 
 ## Further Development

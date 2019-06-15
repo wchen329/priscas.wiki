@@ -19,16 +19,17 @@ The following is a list of planned features for the simulator:
 Development will be divided into several milestone with a set of targeted features. The milestones correspond as follows:
 
 ## Milestone 1 (0.1) [mid June 2019]
-* Single cycle and five stage pipeline MIPS-32 simulation
-* Interactive shell, batching, unattended, and assembling modes
-* Breakpointing on symbols / labels
-* Basic .NET based GUI written in C#
+#### ✔ Single cycle and five stage pipeline MIPS-32 simulation
+#### ✔ Interactive shell, batching, unattended, and assembling modes
+#### ✔ Breakpointing on symbols / labels
+#### ✔ Basic .NET based GUI written in C#
 
 ## Milestone 2 (0.2) [mid July 2019]
-* R10k support
-* x86 Architecture recognition, and 8086 support
-* SMT emulation
-* Pipelining diagrams
+- R10k support
+- x86 Architecture recognition, and 8086 support
+- CPU-specific simulation Options
+- SMT emulation
+- Pipelining diagrams
 
 ## Further Development
 TBD

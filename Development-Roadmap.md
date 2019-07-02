@@ -1,7 +1,7 @@
 Development will be divided into several milestone with a set of targeted features. This also serves as a changelog between versions of the simulator software suite. The milestones correspond as follows:
 ## Milestone 4 (0.4) [mid December 2019]
 - 8086/8087/8088 (16-bit x86 emulation) support
-- Custom ISA support, dynamic linking
+- Custom ISA support through dynamic linking (Windows NT support only first)
 - SMT support
 - VGA, COM port, etc. and Memory Mapped IO emulation
 - Persistent disk (i.e. HDD) emulation and imaging

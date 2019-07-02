@@ -1,4 +1,8 @@
 Development will be divided into several milestone with a set of targeted features. This also serves as a changelog between versions of the simulator software suite. The milestones correspond as follows:
+## Milestone 5 (0.5) [mid January 2020]
+- Stability and testing milestone
+- No new features added
+
 ## Milestone 4 (0.4) [mid December 2019]
 - 8086/8087/8088 (16-bit x86 emulation) support
 - Custom ISA support through dynamic linking (Windows NT support only first)
@@ -8,6 +12,7 @@ Development will be divided into several milestone with a set of targeted featur
 
 ## Milestone 3 (0.3) [mid August 2019]
 - Stability and testing milestone
+- Usage documentation edits to wiki
 - No new features added
 
 ## Milestone 2 (0.2) [late July 2019]

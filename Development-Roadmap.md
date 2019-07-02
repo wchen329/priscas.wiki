@@ -4,6 +4,7 @@ Development will be divided into several milestone with a set of targeted featur
 - Custom ISA support, dynamic linking
 - SMT support
 - VGA, COM port, etc. and Memory Mapped IO emulation
+- Persistent disk (i.e. HDD) emulation and imaging
 
 ## Milestone 3 (0.3) [mid August 2019]
 - Stability and testing milestone

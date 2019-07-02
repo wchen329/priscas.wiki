@@ -4,7 +4,7 @@ Development will be divided into several milestone with a set of targeted featur
 - No new features added
 
 ## Milestone 4 (0.4) [mid December 2019]
-- 8086/8087/8088 (16-bit x86 emulation) support
+- 8086/8087/8088/286 (16-bit x86 emulation) and 386/486 (32-bit x86 emulation) support
 - Custom ISA support through dynamic linking (Windows NT support only first)
 - SMT support
 - VGA, COM port, etc. and Memory Mapped IO emulation

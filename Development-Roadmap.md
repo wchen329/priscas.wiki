@@ -1,4 +1,9 @@
-Development will be divided into several milestone with a set of targeted features. The milestones correspond as follows:
+Development will be divided into several milestone with a set of targeted features. This also serves as a changelog between versions of the simulator software suite. The milestones correspond as follows:
+## Milestone 4 (0.4) [mid December 2019]
+- 8086/8087/8088 (16-bit x86 emulation) support
+- Custom ISA support, dynamic linking
+- SMT support
+- VGA, COM port, etc. and Memory Mapped IO emulation
 
 ## Milestone 3 (0.3) [mid August 2019]
 - Stability and testing milestone
@@ -7,7 +12,7 @@ Development will be divided into several milestone with a set of targeted featur
 ## Milestone 2 (0.2) [mid July 2019]
 - R10k support
 - CPU-specific simulation Options and Debugging Information
-- SMT emulation
+- FPU support for MIPS-32 processors
 - Pipelining diagrams
 - QT simulation GUI (simUI M2)
 

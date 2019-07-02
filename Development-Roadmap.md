@@ -16,7 +16,7 @@ Development will be divided into several milestone with a set of targeted featur
 - No new features added
 
 ## Milestone 2 (0.2) [late July 2019]
-- QT simulation GUI (simUI M2
+- QT simulation GUI (simUI M2)
 - R10k support
 - CPU-specific simulation Options and Debugging Information
 - FPU support for MIPS-32 processors

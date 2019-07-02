@@ -22,6 +22,3 @@ Development will be divided into several milestone with a set of targeted featur
 ✔ Interactive shell, batching, unattended, and assembling modes \
 ✔ Breakpointing on symbols / labels \
 ✔ Basic .NET based GUI written in C#
-
-## Further Development
-TBD

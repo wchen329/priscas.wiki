@@ -11,11 +11,11 @@ Development will be divided into several milestone with a set of targeted featur
 - No new features added
 
 ## Milestone 2 (0.2) [mid July 2019]
+- QT simulation GUI (simUI M2
 - R10k support
 - CPU-specific simulation Options and Debugging Information
 - FPU support for MIPS-32 processors
-- Pipelining diagrams
-- QT simulation GUI (simUI M2)
+- Pipelining diagrams in CSV and available in the QT simulation GUI)
 
 ## Milestone 1 (0.1) [mid June 2019]
 ✔ Single cycle and five stage pipeline MIPS-32 simulation \

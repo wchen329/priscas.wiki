@@ -7,6 +7,7 @@ Development will be divided into several milestone with a set of targeted featur
 - 8086/8087/8088/286 (16-bit x86 emulation) and 386/486/Pentium (32-bit x86 emulation) support
 - Custom ISA support through dynamic linking (Windows NT support only first)
 - SMT support
+- FPU support
 - VGA, COM port, etc. and Memory Mapped IO emulation
 - Persistent disk (i.e. HDD) emulation and imaging
 
@@ -15,12 +16,13 @@ Development will be divided into several milestone with a set of targeted featur
 - Usage documentation edits to wiki
 - No new features added
 
-## Milestone 2 (0.2) [late July 2019]
+## Milestone 2 (0.2) [early August 2019]
+
 - QT simulation GUI (simUI M2)
 - R10k support
-- CPU-specific simulation Options and Debugging Information
-- FPU support for MIPS-32 processors
-- Pipelining diagrams in CSV and available in the QT simulation GUI)
+- CPU-specific simulation Options and Debugging Views
+- Pipelining diagrams in CSV and available in the QT simulation GUI
+- ISA extensions
 
 ## Milestone 1 (0.1) [mid June 2019]
 ✔ Single cycle and five stage pipeline MIPS-32 simulation \

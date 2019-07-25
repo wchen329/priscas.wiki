@@ -11,7 +11,7 @@ Development will be divided into several milestone with a set of targeted featur
 - VGA, COM port, etc. and Memory Mapped IO emulation
 - Persistent disk (i.e. HDD) emulation and imaging
 
-## Milestone 3 (0.3) [mid August 2019]
+## Milestone 3 (0.3) [early September 2019]
 - Stability and testing milestone
 - Usage documentation edits to wiki
 - No new features added

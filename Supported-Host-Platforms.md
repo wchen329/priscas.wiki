@@ -1,7 +1,7 @@
 # Base System Requirements
 The base PRISCAS should be able to be ran easily through the PRISCAS Shell on modern Microsoft Windows systems and most UNIX-like systems. simUI requires Qt support.
 
-## MIPS Tools Core and Shell
+## PRISCAS Core and Shell
 * x86 Personal Computer
 * If Compiling from Source:
    * GCC 4.x

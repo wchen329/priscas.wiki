@@ -6,7 +6,7 @@ The base PRISCAS should be able to be ran easily through the PRISCAS Shell on mo
 * If Compiling from Source:
    * GCC 4.x
    * MSVC 2010 or newer
-   * for the time being Clang is not support (but will be in the the feature)
+   * for the time being Clang is not support (but will be in the feature)
 
 ## simUI Additional Requirements
 * Qt5 Runtime Libraries (the Windows installer includes these)

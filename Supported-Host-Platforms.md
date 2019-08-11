@@ -21,5 +21,7 @@ The following table shows a list of **official** host operating system platforms
 | --- | --- | --- |
 | Debian | 10.x | Buster | 
 | openSUSE | Leap 15.x | - |
-| FreeBSD | 11.x, 12.x | - |
+| FreeBSD* | 11.x, 12.x | - |
 | Microsoft Windows | NT 5.1, 5.2, 6.x, 10.x | XP, XP x64 and 2003, Vista, 7, 8, 8.1, 10 |
+
+\* simUI is not yet supported

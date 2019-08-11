@@ -18,7 +18,7 @@ Now, assuming all paths are relative to the repository root folder:
 
 # UNIX 
 Tools:
-- A Standard UNIX Make Tool. Some of these include **GNU make** or **BSD Make**. FreeBSD has BSD make included and most Linux distributions have GNU make in their repositories if it's not already installed (usually has package name gmake).
+- A Standard UNIX Make Tool. Some of these include **GNU make** or **BSD Make**. FreeBSD has BSD make included and most Linux/GNU distributions have GNU make in their repositories if it's not already installed (usually has package name gmake).
 - qmake (for simUI), this is bundled with Qt Creator (5.3.2 or newer is required)
 
 ## Build Instructions

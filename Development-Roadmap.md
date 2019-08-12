@@ -1,9 +1,10 @@
-Development will be divided into several milestone with a set of targeted features. This also serves as a changelog between versions of the simulator software suite. The milestones correspond as follows:
+Development will be divided into several milestone with a set of targeted features. This also serves as a abbreviated changelog between versions of the simulator software suite. The milestones correspond as follows:
 ## Milestone 6 (0.6) [mid May 2020]
 - Custom ISA support through dynamic linking (Windows support only first)
 - 386 (basic 32-bit x86 emulation) support
 - SMT support
 - VGA emulation
+- Localization: Chinese (Simplified and Traditional), French (France)
 
 ## Milestone 5 (0.5) [mid January 2020]
 - Stability and testing milestone

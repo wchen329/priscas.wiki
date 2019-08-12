@@ -3,6 +3,7 @@ Development will be divided into several milestone with a set of targeted featur
 - Custom ISA support through dynamic linking (Windows support only first)
 - 386 (basic 32-bit x86 emulation) support
 - SMT support
+- COM port emulation and Memory Mapped IO emulation
 - VGA emulation
 
 ## Milestone 5 (0.5) [mid January 2020]
@@ -14,7 +15,6 @@ Development will be divided into several milestone with a set of targeted featur
 - ISA extensions (all platforms)
 - FPU support
 - MIPS R10k support
-- COM port emulation and Memory Mapped IO emulation
 - Persistent disk (i.e. HDD) emulation and imaging
 
 ## Milestone 3 (0.3) [early September 2019]

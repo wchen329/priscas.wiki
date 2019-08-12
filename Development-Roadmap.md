@@ -1,19 +1,20 @@
 Development will be divided into several milestone with a set of targeted features. This also serves as a changelog between versions of the simulator software suite. The milestones correspond as follows:
 ## Milestone 6 (0.6) [mid May 2020]
-- Custom ISA support
-- 8086/8087/8088/286 (16-bit x86 emulation) and 386 (basic 32-bit x86 emulation) support
+- Custom ISA support through dynamic linking (Windows support only first)
+- 386 (basic 32-bit x86 emulation) support
+- SMT support
+- VGA emulation
 
 ## Milestone 5 (0.5) [mid January 2020]
 - Stability and testing milestone
 - No new features added
 
 ## Milestone 4 (0.4) [mid December 2019]
-- Custom ISA support through dynamic linking (Windows NT support only first)
+- 8086/8087/8088/286 (16-bit x86 emulation)
 - ISA extensions (all platforms)
-- SMT support
 - FPU support
-- R10k support
-- VGA, COM port, etc. and Memory Mapped IO emulation
+- MIPS R10k support
+- COM port emulation and Memory Mapped IO emulation
 - Persistent disk (i.e. HDD) emulation and imaging
 
 ## Milestone 3 (0.3) [early September 2019]

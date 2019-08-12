@@ -24,7 +24,7 @@ Development will be divided into several milestone with a set of targeted featur
 ## Milestone 2 (0.2) [early August 2019]
 ✔ QT simulation GUI (simUI M2) \
 ✔ CPU-specific simulation Options and Debugging Views \
-✔ Pipelining diagrams available in the QT simulation GUI \
+✔ Pipelining diagrams available in the QT simulation GUI
 
 ## Milestone 1 (0.1) [mid June 2019]
 ✔ Single cycle and five stage pipeline MIPS-32 simulation \

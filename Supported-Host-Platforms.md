@@ -25,3 +25,6 @@ The following table shows a list of **official** host operating system platforms
 | Microsoft Windows | NT 5.1, 5.2, 6.x, 10.x | XP, XP x64 and 2003, Vista, 7, 8, 8.1, 10 |
 
 \* simUI is not yet supported
+
+## Macintosh Support
+Mac OS X is a certified UNIX operating system and has native Qt Widgets support, so both simUI and the Shell will probably build and run without issue on said operating system. Nothing intentional has been done to prevent Macintosh system builds. However the (sole) developer is unable to test this, so as a result, it's not on the **official** host operating system.

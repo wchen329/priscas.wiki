@@ -19,8 +19,8 @@ Development will be divided into several milestone with a set of targeted featur
 - Persistent disk (i.e. HDD) emulation and imaging
 
 ## Milestone 3 (0.3) [early September 2019]
-✔ Stability and testing milestone
-✔ Usage documentation edits to wiki
+✔ Stability and testing milestone \
+✔ Usage documentation edits to wiki \
 ✔ No new features added
 
 ## Milestone 2 (0.2) [early August 2019]

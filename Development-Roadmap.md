@@ -11,7 +11,6 @@ Development will be divided into several milestone with a set of targeted featur
 - No new features added
 
 ## Milestone 4 (0.4) [mid December 2019]
-- 8086/8087/8088/286 (16-bit x86 emulation)
 - ISA extensions (all platforms)
 - FPU support
 - MIPS R10k support

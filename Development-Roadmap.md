@@ -11,7 +11,7 @@ Development will be divided into several milestone with a set of targeted featur
 
 # Future Milestone
 
-## Milestone 5 (0.6) [TBD]
+## Milestone 5 (0.5) [TBD]
 - Custom ISA support through dynamic linking (Windows support only first)
 - 386 (basic 32-bit x86 emulation) support
 - SMT support
